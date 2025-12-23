@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calc it</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Delius&family=Delius+Swash+Caps&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Momo+Trust+Display&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    <header>
+        <h1 class="word">Calc it!</h1>
+        <nav>
+            <ul class="links">
+                <li><a href="#integral">Integration</a></li>
+                <li><a href="#derivative">Differentiation</a></li>
+                <li><a href="#calc">More about calclus</a></li>
+
+            </ul>
+        </nav>
+        <a class="butt" href="index2.html"><button class="buttt">Calculator!</button></a>
+    </header>
+    
+<div class="div1">
+    <h2 class="titlee">The ultimate calculus calculator</h2>
+    <br> 
+    <p>This is ur online integral and differential calculator based on math the calculus rules and formulas</p>
+    <br>
+    <a href="#integral"> <button class="orange"> Start integrating</button></a>
+    <a href="#derivative" ><button class="blue">Start differentiating</button></a>
+</div>
+<br>
+<h3> Integral Calculator (Antiderivative)</h3>
+<br>
+<div class="dit" id="integral">
+    <h2>Calculate the indefinite integral</h2>
+    <br>
+    <textarea id="integrationn">All lower case plz</textarea>
+    <br> 
+    <button type="button">Calculate Integral</button>
+    <br>
+    <textarea id="integrationans">Result: F(x)+c</textarea>
+    <br>
+    <br>
+    <h2>Understanding Integration</h2>
+    <div class="dif">
+    <p>
+Integration is the reverse process of differentiation, often called finding the antiderivative. It has two main forms:
+
+Indefinite Integral: Produces a function plus an arbitrary constant (F(x) + C). This represents the family of all functions whose derivative is the original function.
+
+Definite Integral: Calculates the net signed area between the function's curve and the x-axis over a given interval (a, b). This is often used to find volumes, areas, and accumulated change.
+
+Fundamental Theorem of Calculus: The definite integral of f(x) from a to b equals F(b) - F(a).
+        </p>
+    </div> 
+    
+</div> 
+<br>
+<h3>Differential calculator (Derivative)</h3>
+<br>
+<div id="derivative">
+    <h2>Calculate the Derivative</h2>
+    <br>
+    <textarea id="deffferetiation">
+        All lower case plz
+    </textarea>
+    <br>
+    <button id="divvv" type="button">
+        Calculate Derivative
+    </button>
+    <br>
+    <textarea id="deffferetiationans">
+        
+    </textarea>
+    <br>
+    <br>
+    <h2>Understanding Differentiation</h2>
+    <div class="iff">
+    <p>
+Differentiation is the process of finding the derivative of a function, which represents how fast one quantity changes in relation to another. Geometrically, it gives the slope of a curve at a specific point, and conceptually, it measures instantaneous change.
+
+Differentiation is widely used to solve practical problems such as finding maximum and minimum values, analyzing motion (velocity and acceleration), and understanding growth and decay in natural and economic systems. It is defined mathematically using the concept of limits.
+    </p>
+    </div>
+</div>
+<h3>More about calculus</h3>
+<div id="calc">
+    <p>
+        Calculus is a branch of mathematics concerned with limits, derivatives, integrals, and infinite series. It is fundamental to modern science and engineering, providing a framework for modeling systems that change over time.
+    </p>
+    <br>
+    <h2>The Limit: The Foundation of calculus</h2>
+    <br>
+    <hr color="gray">
+    <br> 
+    <p>
+        The concept of a limit is what distinguishes calculus from pre-calculus. It describes the value that a function or sequence approaches as the input approaches some value. Both the derivative and the integral are fundamentally defined using limits.
+    </p>
+    <br>
+    <h2>Applications of Calculus</h2>
+    <br>
+    <hr color="gray">
+    <br>
+    <p>
+Physics: Calculating velocity and acceleration from position functions.
+Engineering: Designing bridges, modeling fluid dynamics, and analyzing electronic circuits.
+Economics: Determining optimal production levels and marginal cost or revenue.
+Biology: Modeling population growth and disease spread.
+    </p> 
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.12.0/math.js"></script>
+<script src="script.js"></script> 
+</body>
+</html> 
+
+
+
+
+
+
+
+
+

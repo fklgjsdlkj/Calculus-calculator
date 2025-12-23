@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #005461;
+    font-family: 'Delius', cursive;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    height: 100px;
+    background-color: #F4F4F4;
+    flex-shrink: 0;
+
+}
+
+.links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.links li {
+    display: inline-block;
+    padding: 0 20px;
+}
+
+li, a, h1 {
+    font-weight: 500;
+    color: #143458;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.links li a:hover {
+    color: white;
+    padding: 9px;
+    border-radius: 50px;
+    background-color: rgba(0, 136, 169, 0.8);
+    transition: all 0.3s ease;
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#calculator {
+    font-family: Arial, sans-serif;
+    background-color: hsl(0, 0%, 15%);
+    border-radius: 15px;
+    max-width: 500px;
+    overflow: hidden;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+}
+
+#display {
+    width: 100%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+    border: none;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    outline: none;
+}
+
+#keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 25px;
+}
+
+button {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: none;
+    background-color: #4d4d4d;
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: hsl(0, 0%, 40%);
+}
+
+button:active {
+    background-color: hsl(0, 0%, 50%);
+}
+
+.operator_btn {
+    background-color: hsl(35, 100%, 55%);
+}
+
+.operator_btn:hover {
+    background-color: hsl(35, 100%, 65%);
+}
+
+.operator_btn:active {
+    background-color: hsl(35, 100%, 75%);
+}
+
+.buttt {
+    width: auto;
+    height: auto;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 20px;
+}
+.buttt{
+    padding: 9px 25px;
+    background-color:#FF8040;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+    color: white;
+    width: 200px;
+    height: 40px;
+    transition: transform 0.3s ease;
+    font-size: 20px;
+}
+.buttt:hover{
+    background-color:#FF8040 ;
+    transform: scale(1.1);
+}
+.word {
+    font-weight: bold;
+}
